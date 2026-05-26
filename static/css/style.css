@@ -805,3 +805,266 @@ ONDAS INFERIORES
     }
 }
 
+
+/* =========================================
+RESPONSIVE UNIVERSAL FINAL
+NO MODIFICA TU DISEÑO
+========================================= */
+
+@media screen and (max-width: 1200px){
+
+    .hero-content,
+    .nosotros-contenido,
+    .servicios-grid,
+    .videos-grid,
+    .testimonios-grid{
+        width: 95%;
+    }
+
+    .hero-text h1{
+        font-size: 4rem;
+    }
+}
+
+/* =========================
+TABLETS
+========================= */
+
+@media screen and (max-width: 992px){
+
+    .navbar{
+        width: 94%;
+        padding: 14px 18px;
+    }
+
+    .hero{
+        min-height: auto;
+        padding-bottom: 80px;
+    }
+
+    .hero-content{
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 40px;
+        padding-top: 50px;
+    }
+
+    .hero-img{
+        order: -1;
+    }
+
+    .hero-img img{
+        max-width: 320px;
+    }
+
+    .hero-text h1{
+        font-size: 3.2rem;
+        line-height: 1.05;
+    }
+
+    .nosotros-contenido{
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .videos-grid{
+        grid-template-columns: 1fr;
+        max-width: 500px;
+    }
+
+    .servicios-grid{
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+/* =========================
+CELULARES
+========================= */
+
+@media screen and (max-width: 768px){
+
+    body{
+        overflow-x: hidden;
+    }
+
+    .navbar{
+        flex-direction: column;
+        gap: 12px;
+        border-radius: 28px;
+        padding: 16px;
+    }
+
+    .nav-links{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 14px;
+    }
+
+    .logo-box img{
+        width: 52px;
+        height: 52px;
+        object-fit: cover;
+        border-radius: 50%;
+    }
+
+    .logo-box strong{
+        font-size: 1rem;
+    }
+
+    .hero{
+        padding-top: 10px;
+    }
+
+    .hero-content{
+        width: 92%;
+        gap: 28px;
+    }
+
+    .hero-text h1{
+        font-size: 2.5rem;
+    }
+
+    .hero-text p{
+        font-size: 1rem;
+    }
+
+    .btn-principal{
+        width: 100%;
+        max-width: 320px;
+        text-align: center;
+    }
+
+    .hero-img img{
+        max-width: 240px;
+    }
+
+    .servicios,
+    .nosotros,
+    .galeria-videos,
+    .testimonios,
+    .contacto{
+        padding: 70px 16px;
+    }
+
+    .servicios h2,
+    .nosotros-texto h2,
+    .galeria-videos h2,
+    .testimonios h2,
+    .contacto h2{
+        font-size: 2.2rem;
+    }
+
+    .servicios-grid{
+        grid-template-columns: 1fr;
+    }
+
+    .videos-grid{
+        width: 100%;
+        max-width: 340px;
+    }
+
+    .videos-grid video{
+        border-radius: 24px;
+    }
+
+    .testimonios-grid{
+        grid-template-columns: 1fr;
+    }
+
+    .servicio-card,
+    .testimonio-card{
+        padding: 28px;
+    }
+
+    .nosotros-img img{
+        max-width: 260px;
+    }
+
+    .wspp-float{
+        width: 62px;
+        height: 62px;
+        right: 18px;
+        bottom: 18px;
+    }
+
+    .wspp-float img{
+        width: 34px;
+    }
+
+    footer{
+        padding-bottom: 90px;
+    }
+
+    /* ondas */
+
+    .onda-turquesa{
+        width: 220px;
+        height: 560px;
+        left: -150px;
+    }
+
+    .onda-gris{
+        width: 200px;
+        height: 540px;
+        left: -110px;
+    }
+
+    .linea-1{
+        left: 70px;
+    }
+
+    .linea-2{
+        display: none;
+    }
+
+    .ondas-bottom{
+        width: 260px;
+        height: 260px;
+    }
+
+    .onda-bottom-turquesa{
+        width: 250px;
+        height: 250px;
+    }
+
+    .onda-bottom-gris{
+        width: 220px;
+        height: 220px;
+    }
+}
+
+/* =========================
+CELULARES PEQUEÑOS
+========================= */
+
+@media screen and (max-width: 480px){
+
+    .hero-text h1{
+        font-size: 2rem;
+    }
+
+    .servicios h2,
+    .nosotros-texto h2,
+    .galeria-videos h2,
+    .testimonios h2,
+    .contacto h2{
+        font-size: 1.9rem;
+    }
+
+    .hero-img img{
+        max-width: 210px;
+    }
+
+    .videos-grid{
+        max-width: 280px;
+    }
+
+    .servicio-card,
+    .testimonio-card{
+        padding: 22px;
+    }
+
+    .navbar{
+        width: 96%;
+    }
+}
