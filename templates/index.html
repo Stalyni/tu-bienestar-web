@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tu Bienestar | Masajes Terapéuticos</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+
+<body>
+
+    <div class="fondo-animado">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <div class="ondas-marca">
+        <div class="onda onda-turquesa"></div>
+        <div class="onda onda-gris"></div>
+        <div class="linea-curva linea-1"></div>
+        <div class="linea-curva linea-2"></div>
+    </div>
+
+    
+
+    <header class="hero">
+        <nav class="navbar">
+            <div class="logo-box">
+                <img src="{{ url_for('static', filename='img/logo.png') }}" alt="Logo Tu Bienestar">
+                <strong>TU BIENESTAR</strong>
+            </div>
+
+            <div class="nav-links">
+                <a href="#servicios">Servicios</a>
+                <a href="#contacto">Contacto</a>
+            </div>
+        </nav>
+
+        <section class="hero-content">
+            <div class="hero-text">
+                <p class="etiqueta">Salud y cuidado en nuestras manos</p>
+                <h1>Masajes terapéuticos para tu bienestar</h1>
+                <p>
+                    Tratamientos corporales personalizados para aliviar dolores,
+                    reducir tensión muscular y regalarte un momento de descanso.
+                </p>
+
+                <a class="btn-principal"
+                   href="https://wa.me/56966560792?text=Hola%2C%20quiero%20agendar%20una%20hora%20para%20un%20masaje"
+                   target="_blank">
+                   Agendar por WhatsApp
+                </a>
+            </div>
+
+            <div class="hero-img">
+                <img src="{{ url_for('static', filename='img/logo.png') }}" alt="Tu Bienestar">
+            </div>
+        </section>
+    </header>
+
+    
+
+    <main>
+        <section id="servicios" class="servicios">
+            <h2>Servicios</h2>
+            <p class="subtitulo">Selecciona un servicio y agenda directamente por WhatsApp.</p>
+
+            <div class="servicios-grid">
+
+                <article class="servicio-card">
+                    <h3>Masaje Descontracturante</h3>
+                    <p>Ideal para aliviar tensión muscular, contracturas y dolores corporales.</p>
+                    <a href="https://wa.me/56966560792?text=Hola%2C%20quiero%20agendar%20un%20Masaje%20Descontracturante"
+                       target="_blank">
+                       Agendar servicio
+                    </a>
+                </article>
+
+                <article class="servicio-card">
+                    <h3>Masaje Relajación</h3>
+                    <p>Perfecto para reducir estrés, relajar el cuerpo y calmar la mente.</p>
+                    <a href="https://wa.me/56966560792?text=Hola%2C%20quiero%20agendar%20un%20Masaje%20de%20Relajacion"
+                       target="_blank">
+                       Agendar servicio
+                    </a>
+                </article>
+
+                <article class="servicio-card">
+                    <h3>Masaje Mixto</h3>
+                    <p>Combinación personalizada entre masaje relajante y descontracturante.</p>
+                    <a href="https://wa.me/56966560792?text=Hola%2C%20quiero%20agendar%20un%20Masaje%20Mixto"
+                       target="_blank">
+                       Agendar servicio
+                    </a>
+                </article>
+
+                <article class="servicio-card">
+                    <h3>Masaje Craneofacial</h3>
+                    <p>Ayuda a disminuir dolores de cabeza, tensión facial y estrés acumulado.</p>
+                    <a href="https://wa.me/56966560792?text=Hola%2C%20quiero%20agendar%20un%20Masaje%20Craneofacial"
+                       target="_blank">
+                       Agendar servicio
+                    </a>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="nosotros">
+
+    <div class="nosotros-contenido">
+
+        <div class="nosotros-texto">
+            <p class="etiqueta">Tu Bienestar</p>
+
+            <h2>Cuidado terapéutico personalizado</h2>
+
+            <p>
+                En Tu Bienestar buscamos entregar una experiencia de relajación,
+                alivio muscular y desconexión total mediante terapias corporales
+                personalizadas para cada persona.
+            </p>
+
+            <p>
+                Nuestro enfoque combina bienestar físico y mental en un ambiente
+                cálido, profesional y pensado para que vuelvas a sentirte bien.
+            </p>
+        </div>
+
+        <div class="nosotros-img">
+            <img src="{{ url_for('static', filename='img/logo.png') }}" alt="">
+        </div>
+
+    </div>
+
+</section>
+
+        <section class="galeria-videos">
+    <p class="etiqueta">Espacio y terapias</p>
+    <h2>Momentos de bienestar</h2>
+
+    <div class="videos-grid">
+        <video src="{{ url_for('static', filename='videos/video1.mp4') }}" autoplay muted loop playsinline></video>
+        <video src="{{ url_for('static', filename='videos/video2.mp4') }}" autoplay muted loop playsinline></video>
+        <video src="{{ url_for('static', filename='videos/video3.mp4') }}" autoplay muted loop playsinline></video>
+    </div>
+</section>
+
+        <section class="testimonios">
+
+    <p class="etiqueta">Experiencias</p>
+    <h2>Lo que dicen nuestros pacientes</h2>
+
+    <div class="testimonios-grid">
+
+        <article class="testimonio-card">
+            <div class="stars">★★★★★</div>
+
+            <p>
+                “Excelente atención y ambiente muy relajante.
+                Salí completamente renovada.”
+            </p>
+
+            <h4>— Camila R.</h4>
+        </article>
+
+        <article class="testimonio-card">
+            <div class="stars">★★★★★</div>
+
+            <p>
+                “Muy profesional y dedicada. El masaje descontracturante
+                me ayudó muchísimo.”
+            </p>
+
+            <h4>— Sebastián M.</h4>
+        </article>
+
+        <article class="testimonio-card">
+            <div class="stars">★★★★★</div>
+
+            <p>
+                “La experiencia fue increíble desde que entré.
+                Definitivamente volveré.”
+            </p>
+
+            <h4>— Daniela P.</h4>
+        </article>
+
+    </div>
+
+</section>
+
+        <section id="contacto" class="contacto">
+            <h2>Agenda tu cita</h2>
+            <p>Atención en San Antonio 378, Santiago Centro.</p>
+
+            <a class="btn-principal"
+               href="https://wa.me/56966560792?text=Hola%2C%20me%20gustaria%20agendar%20una%20hora"
+               target="_blank">
+               Contactar por WhatsApp
+            </a>
+        </section>
+    </main>
+
+    
+    <footer>
+        <div class="ondas-bottom">
+            <div class="onda-bottom-turquesa"></div>
+            <div class="onda-bottom-gris"></div>
+            <div class="linea-bottom"></div>
+        </div>
+
+        <p>© 2026 Tu Bienestar | Masajes Terapéuticos</p>
+    </footer>
+
+    <a class="wspp-float"
+   href="https://wa.me/56966560792?text=Hola%2C%20quiero%20agendar%20una%20hora"
+   target="_blank">
+    <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp">
+    </a>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+    
+</body>
+
+</html>
